@@ -3,18 +3,9 @@ using UnityEngine;
 
 namespace CityLife
 {
-    /// <summary>A named place a delivery can be dropped off at. Placed in the scene by the CityBuilder.</summary>
-    public class MissionLocation : MonoBehaviour
-    {
-        public string displayName = "Location";
-        public Vector3 Position { get { return transform.position; } }
-    }
 
-    /// <summary>A job board / pick-up point. Press F nearby to accept a delivery.</summary>
-    public class MissionDepot : MonoBehaviour
-    {
-        public string displayName = "Depot";
-    }
+
+
 
     public class MissionObjective
     {
